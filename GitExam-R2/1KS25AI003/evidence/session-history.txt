@@ -20,3 +20,49 @@ git diff main origin/main -- desk-review.txt
 git pull --ff-only origin main
 git log --oneline origin/main
 notepad  shift-plan.txt.
+git add .
+git add.
+git add shift-plan.txt
+git commit -m "git commit -m "Add revision timetable"
+
+git commit -m "git commit -m "Add revision timetable"
+[$ git commit -m "add revision timetable"
+git commit -m "add revision timetable"
+git fetch origin
+git log --oneline --graph --all
+notepad evidence.txt
+git fetch origin
+git pull --ff-only origin main
+git rebase origin/main
+git add shift-plan.txt
+git commit -m "add revision timetable"
+git commit -m "add revision timetable updated"
+git add shift-plan.txt
+git commit -m "Added revision timetable"
+"git commit -a"
+git fetch origin
+git log --oneline --graph --all
+git rebase origin/main
+git add shift-plan.txt
+git commit -m "Added revision timetable"
+git fetch origin
+git rebase origin/main
+git rebase main
+git push origin main
+notepad weekly-check.txt
+git fetch origin
+git rebase main
+git rebase origin/main
+git fetch origin
+git log --oneline --graph --all
+git rebase origin/main
+git commit -m "staged the the commits"
+git add shift-plan.txt
+git commit -m "staged the the commits"
+git add shift-plan.txt
+git commit -m "staged the the commits"
+git add shift-plan.txt
+git commit -m "staged the the commits"
+git push origin main
+git switch -c guide
+notepad revision-guide.txt

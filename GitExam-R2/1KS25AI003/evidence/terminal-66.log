@@ -1,1 +1,742 @@
 [m[?25h[?9001l[?1004lREADY - Start the practical.
+[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [KEXAM ~/GitExam-R2/1KS25AI003 $ git clone [7mhttps://github.com/aishuintech121/1KS25AI003-study-guide.git[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chttps://github.com/aishuintech121/1KS25AI003-study-guide.git
+[?2004l[m[?25hCloning into '1KS25AI003-study-guide'...
+remote: Enumerating objects: 3, done.[K
+remote: Counting objects: 100% (3/3), done.[K
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)[K
+Receiving objects: 100% (3/3), done.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log
+[?2004l[m[?25hfatal: your current branch 'main' does not have any commits yet
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log --i[Konelib[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mgit log --oneline origin/main[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit log --oneline origin/main
+[A
+[?2004l[m[?25hfatal: ambiguous argument 'origin/main': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log --oneline origin/main[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[Ksr[Ktatus
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+[?25lwarning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main[H
+[27;1HNo commits yet[H
+[29;1HUntracked files:
+  (use "git add <file>..." to include in what will be committed)[31m[H
+[31;9H../../.VirtualBox/[H
+[32;9H../../.anaconda/[H
+[33;9H../../.bash_history[H
+[34;9H../../.cache/[H
+[35;9H../../.conda/[H
+[36;9H../../.condarc[H
+[37;9H../../.continuum/[H
+[38;9H../../.copilot/[H
+[39;9H../../.eclipse/[H
+[40;9H../../.gemini/[H
+[41;9H../../.gitconfig[H
+[42;9H../../.idlerc/[H
+[43;9H../../.ipynb_checkpoints/[H
+[44;9H../../.ipython/[H
+[45;9H../../.jupyter/[H
+[46;9H../../.keras/[H
+[47;9H../../.lesshst[H
+[48;9H../../.local/[H
+[49;9H../../.matplotlib/[H
+[50;9H../../.minttyrc[H
+[51;9H../../.p2/[H
+[52;9H../../.viminfo[H
+[53;9H../../.vscode-shared/[H
+[54;9H../../.vscode/[H
+[55;9H../../AppData/[H
+[56;9H../../Contacts/[H
+[57;9H../../Desktop/[H
+[58;9H../../Documents/[H
+[59;9H../../Downloads/[H
+[60;9H../../Favorites/[H
+[61;9H../[H
+[62;9H../../GitExam/[H
+[63;9H../../Links/[H
+[64;9H../../Music/[H
+[65;9H../../NTUSER.DAT[H
+[66;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[H
+[67;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[H
+[68;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[H
+[69;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[H
+[70;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[H
+[71;9H../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[?25h[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit fetch origin[27mgit fetch origin
+[?2004l[m[?25hremote: Enumerating objects: 33, done.[K
+remote: Counting objects: 100% (33/33), done.[K
+remote: Compressing objects: 100% (14/14), done.
+remote: Total 33 (delta 8), reused 32 (delta 8), pack-reused 0 (from 0)
+Unpacking objects:  12% (4/33)Unpacking objects:  27% (9/33)Unpacking objects:  39% (13/33)Unpacking objects:  54% (18/33)Unpacking objects:  66% (22/33)Unpacking objects:  78% (26/33)Unpacking objects:  93% (31/33)Unpacking objects: 100% (33/33), 3.34 KiB | 29.00 KiB/s, done.
+From https://github.com/aishuintech121/labexperiment
+ * [new branch]      lab        -> origin/lab
+ * [new branch]      main       -> origin/main
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit log --oneline origin/main[27mgit log --oneline origin/main
+[?2004l[m[?25h[33m4ab67c6[m[33m ([31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mMerge pull request #1 from aishuintech121/lab
+[33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[33mfa4f128 [mnew text insert[K
+[33me4d6b10 [mresolve[K
+[33m8c6cf74 [mfixxxed[K
+[33m4e77147 [mfixxer[K
+[33m88bedfc [mfixed[K
+[33mc30c339 [minitial[K
+[33m0d7fac0 [mupdated[K
+[33mc53f7a7 [mupdated[K
+[33m9815636 [mchanged[K
+[33m55b3867 [minitial commit[K
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit log --oneline main[27mgit log --oneline main
+[?2004l[m[?25hfatal: ambiguous argument 'main': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit diff main origin/main -- desk-review.txt[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit diff main origin/main -- desk-review.txt
+[?2004l[m[?25hfatal: bad revision 'main'
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git diff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[22Plog --oneline main[7@origin/[C[C[C[C[13Pfetch orig[C[C
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch origindiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[22Plog --oneline main[7@origin/[C[C[C[C
+[?2004l[m[?25h[33m4ab67c6[m[33m ([31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mMerge pull request #1 from aishuintech121/lab
+[33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[33mfa4f128 [mnew text insert[K
+[33me4d6b10 [mresolve[K
+[33m8c6cf74 [mfixxxed[K
+[33m4e77147 [mfixxer[K
+[33m88bedfc [mfixed[K
+[33mc30c339 [minitial[K
+[33m0d7fac0 [mupdated[K
+[33mc53f7a7 [mupdated[K
+[33m9815636 [mchanged[K
+[33m55b3867 [minitial commit[K
+[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log --oneline origin/main[13Pfetch orig[C[Cdiff main origin/main -- desk-review.txt
+[?2004l[m[?25hfatal: bad revision 'main'
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git diff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[15Plog --oneline origin/main[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mgit pull --ff-only origin main[27mgit pull --ff-only origin main
+[?2004l[m[?25hFrom https://github.com/aishuintech121/labexperiment
+ * branch            main       -> FETCH_HEAD
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit log --oneline origin/main[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit log --oneline origin/main
+[A
+[?2004l[m[?25h[33m4ab67c6[m[33m ([36m[1mHEAD[33m[22m -> [32m[1mmain[33m[22m, [31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mMerge pull request #1 from aishuintech121/lab
+[33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[33mfa4f128 [mnew text insert[K
+[33me4d6b10 [mresolve[K
+[33m8c6cf74 [mfixxxed[K
+[33m4e77147 [mfixxer[K
+[33m88bedfc [mfixed[K
+[33mc30c339 [minitial[K
+[33m0d7fac0 [mupdated[K
+[33mc53f7a7 [mupdated[K
+[33m9815636 [mchanged[K
+[33m55b3867 [minitial commit[K
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ notepad shift[K[K[K[K[K[7m shift-plan.txt.[27m shift-plan.txt.
+[?2004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add .
+[?2004l[m[?25hwarning: adding embedded git repository: GitExam-R2/1KS25AI003/1KS25AI003-study-guide
+[33mhint: You've added another git repository inside your current repository.[m
+[33mhint: Clones of the outer repository will not contain the contents of[m
+[33mhint: the embedded repository and will not know how to obtain it.[m
+[33mhint: If you meant to add a submodule, use:[m
+[33mhint:[m
+[33mhint:   git submodule add <url> GitExam-R2/1KS25AI003/1KS25AI003-study-guide[m
+[33mhint:[m
+[33mhint: If you added this path by mistake, you can remove it from the[m
+[33mhint: index with:[m
+[33mhint:[m
+[33mhint:   git rm --cached GitExam-R2/1KS25AI003/1KS25AI003-study-guide[m
+[33mhint:[m
+[33mhint: See "git help submodule" for more information.[m
+[33mhint: Disable this message with "git config set advice.addEmbeddedRepo false"[m
+warning: in the working copy of 'GitExam-R2/1KS25AI003/evidence.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GitExam-R2/1KS25AI003/evidence/session-history.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GitExam-R2/1KS25AI003/exam-shell.rc', LF will be replaced by CRLF the next time Git touches it
+warning: adding embedded git repository: GitExam-R2/1KS25AI003/hook
+warning: in the working copy of 'GitExam-R2/1KS25AI003/templates/ci/.github/workflows/ci.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GitExam-R2/1KS25AI003/templates/ci/project.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GitExam-R2/1KS25AI003/templates/ci/tests/expected.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'GitExam-R2/1KS25AI003/templates/pre-commit', LF will be replaced by CRLF the next time Git touches it
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add .[K[K.
+[?2004l[m[?25hgit: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add.[K .[15@notepad  shift-plan.txt[C[1P[1P[1P[1P[1P[1P[1P[1P[1@g[1@i[1@t[C[1@ [1@a[1@d[1@d[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "[7mgit commit -m "Add revision timetable"[27mgit commit -m "Add revision timetable"
+[?2004l[?2004h> not[K[K[K
+[?2004l[?2004h> git commit -m "git commit -m "Add revision timetable"
+[?5h[?5l[1;5t[K[K[K[K$ GIT[K[K[Kgit commit -m "addd[K revision timetable"
+[?2004l[m[?25herror: pathspec 'revision' did not match any file(s) known to git
+error: pathspec 'timetable
+
+git commit -m git' did not match any file(s) known to git
+error: pathspec 'commit' did not match any file(s) known to git
+[?9001l[?1004lbash: [$: command not found
+[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [$ git commit -m "add revision timetable"[1P[1P[C[1P[?5h[?5l[?5h[?5l[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+[?2004l[m[?25h[main 6e7b8a1] add revision timetable
+ 11 files changed, 115 insertions(+)
+ create mode 160000 GitExam-R2/1KS25AI003/1KS25AI003-study-guide
+ create mode 100644 GitExam-R2/1KS25AI003/evidence.txt
+ create mode 100644 GitExam-R2/1KS25AI003/evidence/session-history.txt
+ create mode 100644 GitExam-R2/1KS25AI003/evidence/terminal-66.log
+ create mode 100644 GitExam-R2/1KS25AI003/exam-shell.rc
+ create mode 160000 GitExam-R2/1KS25AI003/hook
+ create mode 100644 GitExam-R2/1KS25AI003/shift-plan.txt
+ create mode 100644 GitExam-R2/1KS25AI003/templates/ci/.github/workflows/ci.yml
+ create mode 100644 GitExam-R2/1KS25AI003/templates/ci/project.txt
+ create mode 100644 GitExam-R2/1KS25AI003/templates/ci/tests/expected.txt
+ create mode 100644 GitExam-R2/1KS25AI003/templates/pre-commit
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit fetch origin[27mgit fetch origin
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit log --oneline --graph --all[27mgit log --oneline --graph --all
+[?2004l[m[?25h* [33m6e7b8a1 ([36m[1mHEAD[33m[22m -> [32m[1mmain[33m[22m) [madd revision timetable
+*   [33m4ab67c6 ([31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mMerge pull request #1 from aishuintech121/lab[K
+[32m|[33m\[K[2C[m
+[32m| [m* [33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[32m|/[2C[m
+* [33mfa4f128 [mnew text insert[K
+* [33me4d6b10 [mresolve[K
+* [33m8c6cf74 [mfixxxed[K
+* [33m4e77147 [mfixxer[K
+* [33m88bedfc [mfixed[K
+* [33mc30c339 [minitial[K
+* [33m0d7fac0 [mupdated[K
+* [33mc53f7a7 [mupdated[K
+* [33m9815636 [mchanged[K
+* [33m55b3867 [minitial commit[K
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ ^C[?2004l[?2004h[?2004l
+[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ notepad evidence.txt
+[?2004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit fetch origin[27mgit fetch origin
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch originnotepad evidence.txtgit log --oneline --graph --all[15Pfetch origincommit -m "add revision timetable"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3@[$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "git commit -m "Add revision timetable"
+
+git commit -m "git commit -m "Add revision timetable"[A[A[31Padd shift-plan.txt
+[K
+[K[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K.[15@notepad  shift-plan.txt[Cgit log --oneline origin/main[1@pull --ff-only origin [C[C[C[Cdiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[14Ppull --ff-only origin main
+[?2004l[m[?25hFrom https://github.com/aishuintech121/labexperiment
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ [7mgit rebase origin/main[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit rebase origin/main
+[A
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase origin/main[8@pull --ff-only origin [C[C[C[C[14Pfetch orig[C[Cnotepad evidence.txtgit log --oneline --graph --all[15Pfetch origincommit -m "add revision timetable"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3@[$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "git commit -m "Add revision timetable"
+
+git commit -m "git commit -m "Add revision timetable"[A[A[31Padd shift-plan.txt
+[K
+[K[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add shift-plan.txtrebase origin/main[8@pull --ff-only origin [C[C[C[C[14Pfetch orig[C[Cnotepad evidence.txtgit log --oneline --graph --all[15Pfetch origincommit -m "add revision timetable"
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        [31mmodified:   evidence.txt[K[m
+        [31mmodified:   evidence/session-history.txt[K[m
+        [31mmodified:   evidence/terminal-66.log[K[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        [31m../../.VirtualBox/[K[m
+        [31m../../.anaconda/[K[m
+        [31m../../.bash_history[K[m
+        [31m../../.cache/[K[m
+        [31m../../.conda/[K[m
+        [31m../../.condarc[K[m
+        [31m../../.continuum/[K[m
+        [31m../../.copilot/[K[m
+        [31m../../.eclipse/[K[m
+        [31m../../.gemini/[K[m
+        [31m../../.gitconfig[K[m
+        [31m../../.idlerc/[K[m
+        [31m../../.ipynb_checkpoints/[K[m
+        [31m../../.ipython/[K[m
+        [31m../../.jupyter/[K[m
+        [31m../../.keras/[K[m
+        [31m../../.lesshst[K[m
+        [31m../../.local/[K[m
+        [31m../../.matplotlib/[K[m
+        [31m../../.minttyrc[K[m
+        [31m../../.p2/[K[m
+        [31m../../.viminfo[K[m
+        [31m../../.vscode-shared/[K[m
+        [31m../../.vscode/[K[m
+        [31m../../AppData/[K[m
+        [31m../../Contacts/[K[m
+        [31m../../Desktop/[K[m
+        [31m../../Documents/[K[m
+        [31m../../Downloads/[K[m
+        [31m../../Favorites/[K[m
+        [31m../.browser-1KS25AI003.UhAriX/[K[m
+        [31m../.browser-1KS25AI003.yqeeL4/[K[m
+        [31m../../GitExam/[K[m
+        [31m../../Links/[K[m
+        [31m../../Music/[K[m
+        [31m../../NTUSER.DAT[K[m
+[31m[8C../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[K[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "add revision timetable" "u"p"d"a"r"[1P"t"e"d"[C
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        [31mmodified:   evidence.txt[K[m
+        [31mmodified:   evidence/session-history.txt[K[m
+        [31mmodified:   evidence/terminal-66.log[K[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        [31m../../.VirtualBox/[K[m
+        [31m../../.anaconda/[K[m
+        [31m../../.bash_history[K[m
+        [31m../../.cache/[K[m
+        [31m../../.conda/[K[m
+        [31m../../.condarc[K[m
+        [31m../../.continuum/[K[m
+        [31m../../.copilot/[K[m
+        [31m../../.eclipse/[K[m
+        [31m../../.gemini/[K[m
+        [31m../../.gitconfig[K[m
+        [31m../../.idlerc/[K[m
+        [31m../../.ipynb_checkpoints/[K[m
+        [31m../../.ipython/[K[m
+        [31m../../.jupyter/[K[m
+        [31m../../.keras/[K[m
+        [31m../../.lesshst[K[m
+        [31m../../.local/[K[m
+        [31m../../.matplotlib/[K[m
+        [31m../../.minttyrc[K[m
+        [31m../../.p2/[K[m
+        [31m../../.viminfo[K[m
+        [31m../../.vscode-shared/[K[m
+        [31m../../.vscode/[K[m
+        [31m../../AppData/[K[m
+        [31m../../Contacts/[K[m
+        [31m../../Desktop/[K[m
+        [31m../../Documents/[K[m
+        [31m../../Downloads/[K[m
+        [31m../../Favorites/[K[m
+        [31m../.browser-1KS25AI003.UhAriX/[K[m
+        [31m../.browser-1KS25AI003.yqeeL4/[K[m
+        [31m../../GitExam/[K[m
+        [31m../../Links/[K[m
+        [31m../../Music/[K[m
+        [31m../../NTUSER.DAT[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[K[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "add revision timetable updated"[1P[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?5h[?5l[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kgit commit -m "add revision timetable"[16Padd shift-plan.txt
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add shift-plan.txt[Kgit commit -m "add revision timetable"[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mgit commit -m "Add revision timetable"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "Add revision timetable"[1@e[1@d[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        [31mmodified:   evidence.txt[K[m
+        [31mmodified:   evidence/session-history.txt[K[m
+        [31mmodified:   evidence/terminal-66.log[K[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        [31m../../.VirtualBox/[K[m
+        [31m../../.anaconda/[K[m
+        [31m../../.bash_history[K[m
+        [31m../../.cache/[K[m
+        [31m../../.conda/[K[m
+        [31m../../.condarc[K[m
+        [31m../../.continuum/[K[m
+        [31m../../.copilot/[K[m
+        [31m../../.eclipse/[K[m
+        [31m../../.gemini/[K[m
+        [31m../../.gitconfig[K[m
+        [31m../../.idlerc/[K[m
+        [31m../../.ipynb_checkpoints/[K[m
+        [31m../../.ipython/[K[m
+        [31m../../.jupyter/[K[m
+        [31m../../.keras/[K[m
+        [31m../../.lesshst[K[m
+        [31m../../.local/[K[m
+        [31m../../.matplotlib/[K[m
+        [31m../../.minttyrc[K[m
+        [31m../../.p2/[K[m
+        [31m../../.viminfo[K[m
+        [31m../../.vscode-shared/[K[m
+        [31m../../.vscode/[K[m
+        [31m../../AppData/[K[m
+        [31m../../Contacts/[K[m
+        [31m../../Desktop/[K[m
+        [31m../../Documents/[K[m
+        [31m../../Downloads/[K[m
+        [31m../../Favorites/[K[m
+        [31m../.browser-1KS25AI003.UhAriX/[K[m
+        [31m../.browser-1KS25AI003.yqeeL4/[K[m
+        [31m../../GitExam/[K[m
+        [31m../../Links/[K[m
+        [31m../../Music/[K[m
+        [31m../../NTUSER.DAT[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[K[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -a"[1@"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l[?5h[?5l
+[?2004lbash: git commit -a: command not found
+[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ "git commit -a"[25@git commit -m "Added revision timetable[C[18Padd shift-plan.txt[Kgit commit -m "add revision timetable"[16Padd shift-plan.txtrebase origin/main[8@pull --ff-only origin [C[C[C[C[14Pfetch orig[C[C
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch origin[1P"git commit -a"[25@git commit -m "Added revision timetable[C[18Padd shift-plan.txt[Kgit commit -m "add revision timetable"[16Padd shift-plan.txtrebase origin/main[8@pull --ff-only origin [C[C[C[C[14Pfetch orig[C[Cnotepad evidence.txtgit log --oneline --graph --all
+[?2004l[m[?25h* [33m6e7b8a1 ([36m[1mHEAD[33m[22m -> [32m[1mmain[33m[22m) [madd revision timetable
+*   [33m4ab67c6 ([31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mMerge pull request #1 from aishuintech121/lab[K
+[32m|[33m\[K[2C[m
+[32m| [m* [33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[32m|/[2C[m
+* [33mfa4f128 [mnew text insert[K
+* [33me4d6b10 [mresolve[K
+* [33m8c6cf74 [mfixxxed[K
+* [33m4e77147 [mfixxer[K
+* [33m88bedfc [mfixed[K
+* [33mc30c339 [minitial[K
+* [33m0d7fac0 [mupdated[K
+* [33mc53f7a7 [mupdated[K
+* [33m9815636 [mchanged[K
+* [33m55b3867 [minitial commit[K
+[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log --oneline --graph --all[15Pfetch origin[1P"git commit -a"[25@git commit -m "Added revision timetable[C[18Padd shift-plan.txt[Kgit commit -m "add revision timetable"[16Padd shift-plan.txtrebase origin/main[8@pull --ff-only origin [C[C[C[C[14Pfetch orig[C[Cnotepad evidence.txtgit log --oneline --graph --all[15Pfetch origincommit -m "add revision timetable"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3@[$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "git commit -m "Add revision timetable"
+
+git commit -m "git commit -m "Add revision timetable"[A[A[31Padd shift-plan.txt
+[K
+[K[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K.[15@notepad  shift-plan.txt[Cgit log --oneline origin/main[1@pull --ff-only origin [C[C[C[Cdiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[15Plog --oneline origin/main[13Pfetch orig[C[Cdiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[22Plog --oneline main[7@origin/[C[C[C[C[13Pfetch orig[C[C[6Pstatuslog --oneline origin/main[Kclone https://github.com/aishuintech121/1KS25AI003-study-guide.git[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[35Pecho 'READY - Start the practical.'[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csubmit_exam() {   history -a || return 1;   history > "$EXAM_DIR/evidence/commands.txt" || return 1;   touch "$EXAM_DIR/evidence/package.requested" || return 1;   echo 'Wait for UPLOAD ZIP READY in Window 1.';   exit; }[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CPS1='EXAM \w \$ '[K[10@ROMPT_COMMAND='history -a[C[7Pexport GIT_PAGER=cat[4Punset HISTIGNOREexport GIT_PAGER=catPROMPT_COMMAND='history -a'[10PS1='EXAM \w \$ [Csubmit_exam() {   history -a || return 1;   history > "$EXAM_DIR/evidence/commands.txt" || return 1;   touch "$EXAM_DIR/evidence/package.requested" || return 1;   echo 'Wait for UPLOAD ZIP READY in Window 1.';   exit; }[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho 'READY - Start the practical.'[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit clone https://github.com/aishuintech121/1KS25AI003-study-guide.git[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clog[K --oneline origin/mainstatus[Kfetch origin[13@log --oneline origin/ma[C[C[7P[C[C[C[Cdiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cfetch origin[K[13@log --oneline origin/ma[C[Cdiff main origin/main -- desk-review.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[14Ppull --ff-only origin main[1Plog --oneline origin/[C[C[C[C[5Pnotepad  shift-plan.txt.[15Pgit add [C[Kshift-plan.txtcommit -m "git commit -m "Add revision timetable"
+
+git commit -m "git commit -m "Add revision timetable"[A[A[12P[$ git commit -m "a
+[K
+[K[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[22Pfetch originlog --oneline --graph --all[11Pnotepad evidence.txt[4Pgit fetch origin[14@pull --ff-only origin ma[C[C[8Prebase origin/[C[C[C[C
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase origin/mainlog --oneline --graph --all[15Pfetch origin[1P"git commit -a"[25@git commit -m "Added revision timetable[C[18Padd shift-plan.txt
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add shift-plan.txtrebase origin/mainlog --oneline --graph --all[15Pfetch origin[1P"git commit -a"[25@git commit -m "Added revision timetable[C
+[?2004l[m[?25h[main 8aa3b5a] Added revision timetable
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "Added revision timetable"[18Padd shift-plan.txtrebase origin/mainlog --oneline --graph --all[15Pfetch origin
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch origincommit -m "Added revision timetable"[18Padd shift-plan.txtrebase origin/main
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase origin/main[6Pfetch orig[C[Ccommit -m "Added revision timetable"[18Padd shift-plan.txtrebase origin/mainlog --oneline --graph --all[15Pfetch origin[1P"git commit -a"[25@git commit -m "Added revision timetable[C[18Padd shift-plan.txt[Kgit commit -m "add revision timetable"[16Padd shift-plan.txtrebase origin/main[K[K[K[K[K[K[K[K[K[K[Kmain
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase main[7@origin/[C[C[C[C[6Pfetch orig[C[Ccommit -m "Added revision timetable"[18Padd shift-plan.txt[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mgit push origin main[27mgit push origin main
+[?2004l[m[?25hEnumerating objects: 25, done.
+Counting objects: 100% (25/25), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (24/24), 3.01 KiB | 1.51 MiB/s, done.
+Total 24 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas:   0% (0/4)[Kremote: Resolving deltas: 100% (4/4), completed with 1 local object.[K
+To https://github.com/aishuintech121/labexperiment.git
+   4ab67c6..8aa3b5a  main -> main
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C[6Pfetch orig[C[Ccommit -m "Added revision timetable"[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Knotepad [7mweekly-check.txt[27mweekly-check.txt
+[?2004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ notepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C[6Pfetch orig[C[C
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch originnotepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase main[1@fetch orig[C[Cnotepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase origin/main[7P[C[C[C[C[1@fetch orig[C[C
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git fetch origin[6@rebase origin/ma[C[C[7P[C[C[C[C[1@fetch orig[C[Cnotepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C[6Pfetch orig[C[Ccommit -m "Added revision timetable"[18Padd shift-plan.txt[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[?5h[?5l[7mgit log --oneline --graph --all[27mgit log --oneline --graph --all
+[?2004l[m[?25h* [33m8aa3b5a ([36m[1mHEAD[33m[22m -> [32m[1mmain[33m[22m, [31m[1morigin/main[33m[22m, [31m[1morigin/HEAD[33m[22m) [mAdded revision timetable
+* [33m6e7b8a1 [madd revision timetable[K
+*   [33m4ab67c6 [mMerge pull request #1 from aishuintech121/lab[K
+[32m|[33m\[K[2C[m
+[32m| [m* [33mfbf0360 ([31m[1morigin/lab[33m[22m) [madded lab[K
+[32m|/[2C[m
+* [33mfa4f128 [mnew text insert[K
+* [33me4d6b10 [mresolve[K
+* [33m8c6cf74 [mfixxxed[K
+* [33m4e77147 [mfixxer[K
+* [33m88bedfc [mfixed[K
+* [33mc30c339 [minitial[K
+* [33m0d7fac0 [mupdated[K
+* [33mc53f7a7 [mupdated[K
+* [33m9815636 [mchanged[K
+* [33m55b3867 [minitial commit[K
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git log --oneline --graph --all[15Pfetch origin[6@rebase origin/ma[C[C[7P[C[C[C[C[7@origin/[C[C[C[C
+[?2004l[m[?25herror: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git rebase origin/mainlog --oneline --graph --all[15Pfetch origin[6@rebase origin/ma[C[C[7P[C[C[C[C[1@fetch orig[C[Cnotepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C[6Pfetch orig[C[Ccommit -m "Added revision timetable"[C[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"s"t"a"g"e"d" "u"[1P"t"h"e" "t"h"e" "c"o"m"m"i"t"s"[C[?5h[?5l
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        [31mmodified:   evidence.txt[K[m
+        [31mmodified:   evidence/session-history.txt[K[m
+        [31mmodified:   evidence/terminal-66.log[K[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        [31m../../.VirtualBox/[K[m
+        [31m../../.anaconda/[K[m
+        [31m../../.bash_history[K[m
+        [31m../../.cache/[K[m
+        [31m../../.conda/[K[m
+        [31m../../.condarc[K[m
+        [31m../../.continuum/[K[m
+        [31m../../.copilot/[K[m
+        [31m../../.eclipse/[K[m
+        [31m../../.gemini/[K[m
+        [31m../../.gitconfig[K[m
+        [31m../../.idlerc/[K[m
+        [31m../../.ipynb_checkpoints/[K[m
+        [31m../../.ipython/[K[m
+        [31m../../.jupyter/[K[m
+        [31m../../.keras/[K[m
+        [31m../../.lesshst[K[m
+        [31m../../.local/[K[m
+        [31m../../.matplotlib/[K[m
+        [31m../../.minttyrc[K[m
+        [31m../../.p2/[K[m
+        [31m../../.viminfo[K[m
+        [31m../../.vscode-shared/[K[m
+        [31m../../.vscode/[K[m
+        [31m../../AppData/[K[m
+        [31m../../Contacts/[K[m
+        [31m../../Desktop/[K[m
+        [31m../../Documents/[K[m
+        [31m../../Downloads/[K[m
+        [31m../../Favorites/[K[m
+        [31m../.browser-1KS25AI003.UhAriX/[K[m
+        [31m../.browser-1KS25AI003.yqeeL4/[K[m
+        [31mweekly-check.txt[K[m
+        [31m../../GitExam/[K[m
+        [31m../../Links/[K[m
+        [31m../../Music/[K[m
+        [31m../../NTUSER.DAT[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[K[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "staged the the commits"[16Prebase origin/mainlog --oneline --graph --all[15Pfetch origin[6@rebase origin/ma[C[C[7P[C[C[C[C[1@fetch orig[C[Cnotepad weekly-check.txt[4Pgit push origin main[5Prebase[C[C[C[C[C[7@origin/[C[C[C[C[6Pfetch orig[C[Ccommit -m "Added revision timetable"[18Padd shift-plan.txt
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add shift-plan.txtcommit -m "staged the the commits"
+[?2004l[m[?25hwarning: could not open directory 'Application Data/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Local Settings/': Permission denied
+warning: could not open directory 'My Documents/': Permission denied
+warning: could not open directory 'NetHood/': Permission denied
+warning: could not open directory 'PrintHood/': Permission denied
+warning: could not open directory 'Recent/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+warning: could not open directory 'Start Menu/': Permission denied
+warning: could not open directory 'Templates/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        [31mmodified:   evidence.txt[K[m
+        [31mmodified:   evidence/session-history.txt[K[m
+        [31mmodified:   evidence/terminal-66.log[K[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        [31m../../.VirtualBox/[K[m
+        [31m../../.anaconda/[K[m
+        [31m../../.bash_history[K[m
+        [31m../../.cache/[K[m
+        [31m../../.conda/[K[m
+        [31m../../.condarc[K[m
+        [31m../../.continuum/[K[m
+        [31m../../.copilot/[K[m
+        [31m../../.eclipse/[K[m
+        [31m../../.gemini/[K[m
+        [31m../../.gitconfig[K[m
+        [31m../../.idlerc/[K[m
+        [31m../../.ipynb_checkpoints/[K[m
+        [31m../../.ipython/[K[m
+        [31m../../.jupyter/[K[m
+        [31m../../.keras/[K[m
+        [31m../../.lesshst[K[m
+        [31m../../.local/[K[m
+        [31m../../.matplotlib/[K[m
+        [31m../../.minttyrc[K[m
+        [31m../../.p2/[K[m
+        [31m../../.viminfo[K[m
+        [31m../../.vscode-shared/[K[m
+        [31m../../.vscode/[K[m
+        [31m../../AppData/[K[m
+        [31m../../Contacts/[K[m
+        [31m../../Desktop/[K[m
+        [31m../../Documents/[K[m
+        [31m../../Downloads/[K[m
+        [31m../../Favorites/[K[m
+        [31m../.browser-1KS25AI003.UhAriX/[K[m
+        [31m../.browser-1KS25AI003.yqeeL4/[K[m
+        [31mweekly-check.txt[K[m
+        [31m../../GitExam/[K[m
+        [31m../../Links/[K[m
+        [31m../../Music/[K[m
+        [31m../../NTUSER.DAT[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TM.blf.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000001.regtrans-ms.cnpf[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms[K[m
+        [31m../../NTUSER.DAT{559172d4-05c0-11f0-b29d-2088105e74bc}.TMContainer00000000000000000002.regtrans-ms.cnpf[K[m
+        [31m../../OneDrive/[K[m
+        [31m../../Pictures/[K[m
+        [31m../../Saved Games/[K[m
+        [31m../../Searches/[K[m
+        [31m../../Untitled.ipynb[K[m
+        [31m../../Untitled1.ipynb[K[m
+        [31m../../Videos/[K[m
+        [31m../../VirtualBox VMs/[K[m
+        [31m../../anaconda3/[K[m
+        [31m../../dat/[K[m
+        [31m../../data/[K[m
+        [31m../../eclipse-workspace/[K[m
+        [31m../../eclipse/[K[m
+        [31m../../ntuser.dat.LOG1[K[m
+        [31m../../ntuser.dat.LOG2[K[m
+        [31m../../ntuser.ini[K[m
+        [31m../../scikit_learn_data/[K[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git commit -m "staged the the commits"[16Padd shift-plan.txt
+[?2004l[m[?25h[?9001l[?1004l[?2004hEXAM ~/GitExam-R2/1KS25AI003 $ git add shift-plan.txtcommit -m "staged the the commits"
+[?2004l[m
