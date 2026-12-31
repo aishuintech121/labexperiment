@@ -1,0 +1,16 @@
+cd "$EXAM_DIR" || exit 1
+set -o history
+HISTFILE="$EXAM_DIR/evidence/session-history.txt"
+HISTSIZE=10000 HISTFILESIZE=10000 HISTCONTROL=
+unset HISTIGNORE
+export GIT_PAGER=cat
+PROMPT_COMMAND='history -a'
+PS1='EXAM \w \$ '
+submit_exam() {
+  history -a || return 1
+  history > "$EXAM_DIR/evidence/commands.txt" || return 1
+  touch "$EXAM_DIR/evidence/package.requested" || return 1
+  echo 'Wait for UPLOAD ZIP READY in Window 1.'
+  exit
+}
+echo 'READY - Start the practical.'

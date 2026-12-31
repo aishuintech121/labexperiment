@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Teaching hook: inspect only staged .txt file snapshots.
+set -o pipefail; failed=0
+secret_pattern='(^|[[:space:]])(API_KEY|SECRET_KEY|ACCESS_TOKEN)'
+secret_pattern+='[[:space:]]*=[[:space:]]*[^[:space:]]+'
+snapshot=$(mktemp) || exit 1
+trap 'rm -f "$snapshot"' EXIT
+
+while IFS= read -r -d '' file; do
+  [[ "$file" == *.txt ]] || continue
+  if ! git show ":$file" | sed 's/\r$//' > "$snapshot"; then
+    echo "ERROR: Cannot read staged $file"
+    failed=1; continue
+  fi
+
+  if grep -qE '[[:blank:]]$' "$snapshot"; then
+    echo "FORMAT: Trailing whitespace in $file"
+    failed=1
+  fi
+  if ! awk 'length($0) > 80 {exit 1}' "$snapshot"; then
+    echo "LINT: Line longer than 80 characters in $file"
+    failed=1
+  fi
+
+  if grep -qiE "$secret_pattern" "$snapshot"; then
+    echo "SECURITY: Possible secret in $file"
+    failed=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACMR -z)
+
+if (( failed )); then
+  echo "Commit blocked. Fix and stage the files again."
+  exit 1
+fi
+echo "All text-file checks passed."
+exit 0

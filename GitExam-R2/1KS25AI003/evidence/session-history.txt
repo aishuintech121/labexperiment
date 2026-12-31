@@ -1,0 +1,22 @@
+HISTFILE="$EXAM_DIR/evidence/session-history.txt"
+HISTSIZE=10000 HISTFILESIZE=10000 HISTCONTROL=
+unset HISTIGNORE
+export GIT_PAGER=cat
+PROMPT_COMMAND='history -a'
+PS1='EXAM \w \$ '
+submit_exam() {   history -a || return 1;   history > "$EXAM_DIR/evidence/commands.txt" || return 1;   touch "$EXAM_DIR/evidence/package.requested" || return 1;   echo 'Wait for UPLOAD ZIP READY in Window 1.';   exit; }
+echo 'READY - Start the practical.'
+git clone https://github.com/aishuintech121/1KS25AI003-study-guide.git
+git log
+git log --oneline origin/main
+git status
+git fetch origin
+git log --oneline origin/main
+git log --oneline main
+git diff main origin/main -- desk-review.txt
+git fetch origin
+git log --oneline origin/main
+git diff main origin/main -- desk-review.txt
+git pull --ff-only origin main
+git log --oneline origin/main
+notepad  shift-plan.txt.

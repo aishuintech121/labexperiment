@@ -1,0 +1,16 @@
+USN 1KS25AI003
+
+Q1 step 2 short IDs in order (GitHub main, origin/main, local main)
+After GitHub commit, before fetch
+
+After fetch, before pull
+
+After pull
+
+What changed at each step?
+
+PR URL
+
+Failed CI run URL, commit ID and cause
+
+Passing CI run URL and commit ID
